@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Formulir Feedback{% endblock %}
+{% block page_title %}Formulir Umpan Balik{% endblock %}
+{% block subtitle %}Kritik, Saran, dan Masukan{% endblock %}
+
+{% block content %}
+
+  <section class="box">
+    <h2>Formulir Kontak & Saran</h2>
+    <form action="https://httpbin.org/post" method="post">
+      <label>Nama Anda (Opsional):</label><br>
+      <input type="text" name="nama"><br><br>
+
+      <label>Email Anda:</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label>Rating Website (1-10):</label><br>
+      <input type="number" name="rating" min="1" max="10"><br><br>
+
+      <label>Rekomendasikan Website Ini?</label><br>
+      <input type="radio" name="rekomendasi" value="ya"> Ya
+      <input type="radio" name="rekomendasi" value="mungkin"> Mungkin
+      <input type="radio" name="rekomendasi" value="tidak"> Tidak<br><br>
+
+      <label>Topik Menarik:</label><br>
+      <input type="checkbox" name="topik" value="Biodata"> Biodata
+      <input type="checkbox" name="topik" value="Jadwal"> Jadwal
+      <input type="checkbox" name="topik" value="Galeri"> Galeri<br><br>
+
+      <label>Saran Pengembangan:</label><br>
+      <select name="bidang">
+        <option>-- Pilih Bidang --</option>
+        <option>Desain</option>
+        <option>Konten</option>
+        <option>Interaktivitas</option>
+      </select><br><br>
+
+      <label>Pesan Lengkap:</label><br>
+      <textarea name="pesan" rows="4" cols="40"></textarea><br><br>
+
+      <button type="reset">Atur Ulang</button>
+      <button type="submit">Kirim Feedback</button>
+    </form>
+  </section>
+
+{% endblock %}

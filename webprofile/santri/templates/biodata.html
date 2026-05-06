@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Biodata Santri{% endblock %}
+{% block page_title %}Biodata ALIFUDDIN ULUL AZMI{% endblock %}
+{% block subtitle %}Kelas 10 B - Asrama Ibnu Taimiyyah{% endblock %}
+
+
+{% block content %}
+
+  <section class="box">
+    <h2>Biodata Singkat</h2>
+    <img src="{% static 'images/F.png' %}" alt="Foto Santri" class="foto-bulat">
+    <p>Assalamualaikum! Saya adalah siswa HSI Boarding School Purworejo.<br>
+          Saya sedang mencari tujuan atau cita-cita yang bisa menjadikan pribadi yang
+          selalu menebar manfaat. Saat ini saya sedang belajar materi HTML dasar untuk
+          membuat website sederhana. </p>
+  </section>
+
+  <section class="box">
+     <h2>Hobiku</h2>
+        <ul>
+          <li class="mancing">Memancing</li>
+          <li>Olahraga joging</li>
+          <li>Olahraga main bola</li>
+        </ul>
+  </section>
+
+  <section class="box">
+     <h2>Cita-cita</h2>
+        <ol>
+          <li>Jago IT & pintar ngaji</li>
+          <li>Orang yang sukses dunia & akhirat</li>
+          <li>Berbakti kepada orang tua</li>
+          <li>Berguna bagi orang lain</li>
+        </ol>
+  </section>
+
+{% endblock %}

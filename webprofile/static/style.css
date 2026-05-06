@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: rgb(1, 1, 7);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 80px;
+  border-radius: 50%;
+}
+
+nav a {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #b4aaaa;
+  text-decoration: none;
+  color: #1a3faa;
+}
+
+nav a.active,
+nav a:hover {
+  background: #1a3faa;
+  color: white;
+}
+
+/* index */
+.box {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.box h2 {
+  border-left: 5px solid #d4af37;
+  padding-left: 10px;
+  color: #1a3faa;
+}
+
+/* foto bulat */
+.foto-bulat {
+  width: 180px;
+  height: 180px;
+  border-radius: 100%;
+  display: block;
+  margin: 11px auto;
+}
+
+
+/* jadwal */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #1a3faa;
+  color: white;
+}
+
+td,
+th {
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+/* galeri */
+.galeri-grid {
+  background: #fff;
+  border-radius: 12px;
+  margin: 20px;
+  padding: 20px;
+  text-align: left;
+}
+
+.box .gambar {
+  display: inline-block;
+  width: 200px;
+  margin: 10px;
+  border: 1px solid #f0eeee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.box .gambar img {
+  width: 100%;
+  object-fit: cover;
+  height: 150px;
+}
+
+button {
+  background: #1a3faa;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="reset"] {
+  background: gray;
+}
+
+/* ========================================= */
+/* ============ RESPONSIVE AREA ============ */
+/* ========================================= */
+
+/* HP kecil max 768px */
+@media (max-width: 768px) {
+
+  nav a {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .box {
+    padding: 15px;
+    margin: 15px;
+  }
+
+  .foto-bulat {
+    width: 140px;
+    height: 140px;
+  }
+
+  /* tabel bisa scroll kalau kepanjangan */
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* galeri jadi 1 kolom */
+  .box .gambar {
+    width: 100%;
+    margin: 10px auto;
+    display: block;
+  }
+}
+
+/* HP sangat kecil max 480px */
+@media (max-width: 480px) {
+
+  nav a {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  .foto-bulat {
+    width: 120px;
+    height: 120px;
+  }
+
+  .box {
+    padding: 12px;
+  }
+
+  /* semua text sedikit lebih kecil */
+  body {
+    font-size: 15px;
+  }
+}
+

@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Galeri Karya Santri{% endblock %}
+{% block page_title %}Galeri Karya Santri{% endblock %}
+{% block subtitle %}Karya Pertama: Website Profil Pribadi{% endblock %}
+
+
+{% block content %}
+
+  <section class="box">
+    <h2>Karya Desain</h2>
+    <div class="galeri-grid">
+      <figure class="gambar">
+        <img src="{% static 'images/foto cakep.png' %}" alt="Belajar di lab komputer">
+        <figcaption>my galery</figcaption>
+      </figure>
+      <figure class="gambar">
+        <img src="{% static 'images/D.png' %}" alt="Desain logo">
+        <figcaption>my galery</figcaption>
+      </figure>
+      <figure class="gambar">
+        <img src="{% static 'images/E.png' %}" alt="Coding HTML">
+        <figcaption>my galery</figcaption>
+      </figure>
+      <figure class="gambar">
+        <img src="{% static 'images/F.png' %}" alt="Belajar di lab komputer">
+        <figcaption>my galery</figcaption>
+      </figure>
+      <figure class="gambar">
+        <img src="{% static 'images/C.png' %}" alt="Belajar di lab komputer">
+        <figcaption>my galery</figcaption>
+      </figure>
+      <figure class="gambar">
+        <img src="{% static 'images/B.png' %}" alt="Belajar di lab komputer">
+        <figcaption>my galery</figcaption>
+      </figure>
+    </div>
+  </section> 
+  
+  <section class="box">
+    <h2>Karya Video</h2>
+    <iframe width="560" height="315" src="https://jam.dev/c/28cf05ea-24a3-4874-b9a9-55087ef7adee" allowfullscreen></iframe>
+  </section>
+
+{% endblock %}

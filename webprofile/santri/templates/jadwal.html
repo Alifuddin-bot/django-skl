@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Jadwal Harian Santri{% endblock %}
+{% block page_title %}Jadwal Harian Santri{% endblock %}
+{% block subtitle %}Pekan ini: Materi HTML & CSS{% endblock %}
+
+
+{% block content %}
+
+  <section class="box">
+    <h2>Jadwal Kegiatan Belajar</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+      <thead>
+        <tr>
+          <th rowspan="2">Waktu</th>
+          <th rowspan="2">Hari</th>
+          <th colspan="2">Kegiatan</th>
+        </tr>
+        <tr>
+          <th>Pelajaran</th>
+          <th>Keterangan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>08:00 - 10:00</td>
+          <td>Senin</td>
+          <td colspan="2">Pelajaran Web Dasar (Teori HTML)</td>
+        </tr>
+        <tr>
+          <td>10:00 - 10:30</td>
+          <td>Senin</td>
+          <td colspan="2">ISTIRAHAT (Snack & Shalat Dhuha)</td>
+        </tr>
+        <tr>
+          <td>10:30 - 12:00</td>
+          <td>Senin</td>
+          <td colspan="2">Latihan Praktikum HTML Table</td>
+        </tr>
+        <tr>
+          <td>14:00 - 16:00</td>
+          <td>Selasa</td>
+          <td colspan="2">Pelajaran CSS & Box Model</td>
+        </tr>
+        <tr>
+          <td>16:00 - 16:45</td>
+          <td>Selasa</td>
+          <td colspan="2">Olahraga (Renang)(Futsal)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+{% endblock %}
